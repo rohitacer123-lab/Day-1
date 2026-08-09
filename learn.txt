@@ -1,2 +1,3 @@
 Day 1 of Git and Github.
 -git init
+Hello hi
